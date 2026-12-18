@@ -9,3 +9,5 @@ A small project for practising Git and GitHub.
 | `app.py` | Sample code to commit, branch and conflict on |
 | `.gitignore` | Files Git must not track |
 | `.github/workflows/ci.yml` | A basic GitHub Actions (CI) pipeline |
+
+Commit changes
